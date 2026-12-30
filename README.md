@@ -8,6 +8,18 @@ Ostrzeżenia drogowe na bocznym ekranie Android Auto. Aplikacja odczytuje dane z
 
 ## Galeria
 
+### Cały ekran Android Auto z muzyką i ostrzeżeniami
+
+Po zmianie utworu obok mapy widać odtwarzacz. YanDroidAuto domyślnie po 3 sekundach próbuje przywrócić kartę ostrzeżeń. Muzyka może nadal grać w tle. O tym, która karta pozostanie na ekranie, decyduje Android Auto.
+
+![Symulacja zmiany utworu, powrotu ostrzeżeń, otwierania menu i cofania zgłoszenia](galeria/android-auto.gif)
+
+[Film MP4 bez dźwięku · 19 s](https://raw.githubusercontent.com/MareXcodemaster/YanDroidAuto/main/galeria/android-auto.mp4) · [Trzy widoki na jednej grafice](galeria/widoki.png)
+
+**Jak czytać animację** — niebieskie kółka wskazują miejsca dotknięcia. Po otwarciu menu wybierz **Zagrożenie → Prace drogowe**. Przycisk **Anuluj** pozwala cofnąć wybór.
+
+Widoki YanDroidAuto pochodzą z emulatora. Mapa, odtwarzacz, utwory i przełączenie karty to ilustracja przykładowego przebiegu. Dolny pasek z opisami dodano do prezentacji.
+
 Tak wygląda tryb pokazu w emulatorze Android Auto. Nagrania są przyspieszone. Prędkości, odległości i kierunki są przykładowe. Podczas pokazu aplikacja nie wysyła zgłoszeń.
 
 ### Ostrzeżenia na bocznym ekranie
