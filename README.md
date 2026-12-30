@@ -1,10 +1,10 @@
-# YanDroidAuto 1.70
+# YanDroidAuto 1.71
 
 Ostrzeżenia drogowe na bocznym ekranie Android Auto. Aplikacja odczytuje dane z pływającej ikonki Yanosika na telefonie i pokazuje je obok nawigacji. W menu możesz wybrać rodzaj zgłoszenia, a przy aktywnym pytaniu potwierdzić lub odrzucić zdarzenie.
 
-**[Pobierz YanDroidAuto 1.70 na Androida (APK)](https://github.com/MareXcodemaster/YanDroidAuto/releases/download/v1.70/YanDroidAuto-1.70.apk)**
+**[Pobierz YanDroidAuto 1.71 na Androida (APK)](https://github.com/MareXcodemaster/YanDroidAuto/releases/download/v1.71/YanDroidAuto-1.71.apk)**
 
-[Opis wydania](https://github.com/MareXcodemaster/YanDroidAuto/releases/tag/v1.70) · [Prywatność i uprawnienia](PRIVACY.md)
+[Opis wydania](https://github.com/MareXcodemaster/YanDroidAuto/releases/tag/v1.71) · [Prywatność i uprawnienia](PRIVACY.md)
 
 ## Galeria
 
@@ -20,9 +20,9 @@ Pomarańczowy pierścień wypełnia się w miarę zbliżania się do zdarzenia. 
 
 ### Jak zgłosić i cofnąć zdarzenie
 
-Wybierz **Zagrożenie → Zwierzyna**. Jeśli to pomyłka, dotknij **Anuluj**, zanim zniknie pasek pod ikoną.
+Wybierz **Zagrożenie → Prace drogowe**. Jeśli to pomyłka, dotknij **Anuluj**, zanim zniknie pasek pod ikoną.
 
-![Wybór zwierzyny w menu zagrożeń, odliczanie i potwierdzenie anulowania](galeria/zgloszenie.gif)
+![Wybór prac drogowych w menu zagrożeń, odliczanie i potwierdzenie anulowania](galeria/zgloszenie.gif)
 
 ### Menu z aktywnym ostrzeżeniem
 

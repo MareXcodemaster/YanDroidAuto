@@ -1,4 +1,4 @@
-# Prywatność i uprawnienia w wersji 1.70
+# Prywatność i uprawnienia w wersji 1.71
 
 ## Jakie dane są używane
 
@@ -13,7 +13,7 @@
 
 YanDroidAuto przechowuje preferencje lokalnie. Bieżące odczyty są przetwarzane w pamięci procesu. Ta wersja nie zapisuje historii trasy, obrazów panelu ani plików diagnostycznych z odczytami i kliknięciami. System Android może prowadzić własne dzienniki. Aktualizacja nie usuwa automatycznie danych starszych wersji. Wyczyszczenie danych aplikacji usuwa lokalne ustawienia oraz wcześniejsze pliki wewnętrzne.
 
-Wersja 1.70 nie żąda uprawnień do Internetu, lokalizacji GPS, mikrofonu ani galerii. Nie ma własnego serwera ani analityki. Czynności w Yanosiku mogą spowodować przesłanie danych przez Yanosika, w tym lokalizacji zgłoszenia. Yanosik, Android Auto i odtwarzacz działają na własnych zasadach.
+Wersja 1.71 nie żąda uprawnień do Internetu, lokalizacji GPS, mikrofonu ani galerii. Nie ma własnego serwera ani analityki. Czynności w Yanosiku mogą spowodować przesłanie danych przez Yanosika, w tym lokalizacji zgłoszenia. Yanosik, Android Auto i odtwarzacz działają na własnych zasadach.
 
 Usługę wyłączysz w ustawieniach dostępności Androida. Dostęp do powiadomień znajdziesz w specjalnym dostępie aplikacji. Pokazywanie powiadomień wyłączysz w informacjach o aplikacji. Możesz również zamknąć YanDroidAuto z menu lub je odinstalować.
 
