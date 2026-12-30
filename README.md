@@ -1,10 +1,10 @@
-# YanDroidAuto 1.71
+# YanDroidAuto 1.72
 
 Ostrzeżenia drogowe na bocznym ekranie Android Auto. Aplikacja odczytuje dane z pływającej ikonki Yanosika na telefonie i pokazuje je obok nawigacji. W menu możesz wybrać rodzaj zgłoszenia, a przy aktywnym pytaniu potwierdzić lub odrzucić zdarzenie.
 
-**[Pobierz YanDroidAuto 1.71 na Androida (APK)](https://github.com/MareXcodemaster/YanDroidAuto/releases/download/v1.71/YanDroidAuto-1.71.apk)**
+**[Pobierz YanDroidAuto 1.72 na Androida (APK)](https://github.com/MareXcodemaster/YanDroidAuto/releases/download/v1.72/YanDroidAuto-1.72.apk)**
 
-[Opis wydania](https://github.com/MareXcodemaster/YanDroidAuto/releases/tag/v1.71) · [Prywatność i uprawnienia](PRIVACY.md)
+[Opis wydania](https://github.com/MareXcodemaster/YanDroidAuto/releases/tag/v1.72) · [Prywatność i uprawnienia](PRIVACY.md)
 
 ## Galeria
 
