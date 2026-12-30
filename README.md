@@ -6,6 +6,30 @@ Ostrzeżenia drogowe na bocznym ekranie Android Auto. Aplikacja odczytuje dane z
 
 [Opis wydania](https://github.com/MareXcodemaster/YanDroidAuto/releases/tag/v1.70) · [Prywatność i uprawnienia](PRIVACY.md)
 
+## Galeria
+
+Tak wygląda tryb pokazu w emulatorze Android Auto. Nagrania są przyspieszone. Prędkości, odległości i kierunki są przykładowe. Podczas pokazu aplikacja nie wysyła zgłoszeń.
+
+### Ostrzeżenia na bocznym ekranie
+
+| Kontrola · animacja | Fotoradar | Pomiar odcinkowy |
+|:---:|:---:|:---:|
+| [![Odległość maleje, a na końcu pojawia się pytanie o potwierdzenie kontroli](galeria/kontrola.gif)](galeria/kontrola.gif) | [![Fotoradar za 244 m i przekroczenie limitu 70 km/h](galeria/fotoradar.png)](galeria/fotoradar.png) | [![Odcinkowy pomiar prędkości za 359 m](galeria/odcinek.png)](galeria/odcinek.png) |
+
+Pomarańczowy pierścień wypełnia się w miarę zbliżania się do zdarzenia. Gdy przekroczysz limit, prędkość zmieni kolor na czerwony. Jeśli pojawi się pytanie o zdarzenie, wybierz **✓** lub **✕**.
+
+### Jak zgłosić i cofnąć zdarzenie
+
+Wybierz **Zagrożenie → Zwierzyna**. Jeśli to pomyłka, dotknij **Anuluj**, zanim zniknie pasek pod ikoną.
+
+![Wybór zwierzyny w menu zagrożeń, odliczanie i potwierdzenie anulowania](galeria/zgloszenie.gif)
+
+### Menu z aktywnym ostrzeżeniem
+
+Obok przycisków zgłaszania widać prędkość, limit i odległość do fotoradaru. Trzy kropki przy ikonie oznaczają dodatkowe opcje.
+
+![Menu zgłoszeń z prędkością 73 km/h i fotoradarem za 412 m](galeria/menu.png)
+
 ## Przed instalacją
 
 - To wersja testowa. Wymaga Androida 9 lub nowszego, osobno zainstalowanego Yanosika i zgodnego zestawu Android Auto do wyświetlania danych w aucie.
